@@ -30,3 +30,23 @@ The selected gradient boosting model was evaluated on the untouched test dataset
 The model performed similarly on validation and test data, suggesting reasonable generalisation.
 
 These results are from a historical dataset and do not establish suitability for real-world lending decisions.
+
+## Model Explainability
+
+Permutation importance was used to identify the features most useful for predicting repayment difficulties.
+
+The five most important features were:
+
+1. EXT_SOURCE_3
+2. EXT_SOURCE_2
+3. EXT_SOURCE_1
+4. AMT_GOODS_PRICE
+5. AMT_CREDIT
+
+The three external credit-related scores were the strongest predictors.
+
+Loan amounts, employment history and applicant age also contributed to model predictions.
+
+Feature importance measures predictive usefulness and does not establish causation.
+
+The analysis was performed using a sample of 5,000 validation applications.

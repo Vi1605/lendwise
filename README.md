@@ -85,3 +85,43 @@ Run the tests with:
 python -m pytest tests/ -v
 
 Both tests passed successfully.
+
+## Project Overview
+
+LendWise is an end-to-end machine learning project that predicts the probability of repayment difficulties using historical loan application data.
+
+The project demonstrates data exploration, preprocessing, predictive modelling, model evaluation, business decision analysis, explainability, fairness auditing and automated testing.
+
+### Dataset
+
+- Source: Kaggle Home Credit Default Risk
+- Applications: 307,511
+- Original features: 122 columns, including the target
+- Target: Repayment difficulties (1) or no recorded difficulties (0)
+- Train/validation/test split: 60% / 20% / 20%
+
+### Technologies
+
+- Python
+- pandas
+- scikit-learn
+- matplotlib
+- pytest
+- Git and GitHub
+
+### Key Findings
+
+- Gradient boosting outperformed logistic regression on validation data.
+- Final test ROC AUC: 0.759
+- Final test PR AUC: 0.243
+- Final test Brier score: 0.0678
+- External credit-related scores were the strongest predictors.
+- A hypothetical 20% risk cut-off approved approximately 92% of validation applicants.
+- Exploratory fairness analysis identified differences in approval and error rates across groups.
+
+### Limitations
+
+- Historical dataset may not represent current lending conditions.
+- Business profit assumptions are illustrative.
+- Fairness analysis is exploratory and does not establish discrimination or fairness.
+- The model is a portfolio demonstration and is not intended for real lending decisions.

@@ -69,3 +69,19 @@ The false negative rate was higher for Group F, indicating that a larger share o
 The XNA group contained only two applicants and was excluded from the main comparison.
 
 These differences do not establish discrimination or fairness. Further investigation would be required before considering real-world deployment.
+
+## Automated Testing
+
+The project includes automated tests using pytest.
+
+Tests verify:
+- Dataset splitting and absence of overlap between splits.
+- Matching feature and target lengths.
+- Valid model probability outputs between 0 and 1.
+- Predicted class probabilities sum to 1.
+
+Run the tests with:
+
+python -m pytest tests/ -v
+
+Both tests passed successfully.

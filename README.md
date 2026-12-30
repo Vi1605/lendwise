@@ -50,3 +50,22 @@ Loan amounts, employment history and applicant age also contributed to model pre
 Feature importance measures predictive usefulness and does not establish causation.
 
 The analysis was performed using a sample of 5,000 validation applications.
+
+## Fairness Analysis
+
+An exploratory fairness audit was conducted using the validation dataset and a hypothetical 20% predicted-risk approval cut-off.
+
+| Measure | Group F | Group M |
+|---|---|---|
+| Applicants | 40,677 | 20,823 |
+| Approval rate | 93.4% | 88.7% |
+| Actual repayment difficulty rate | 7.0% | 10.1% |
+| False negative rate | 74.0% | 65.7% |
+
+The approval-rate difference was 4.7 percentage points.
+
+The false negative rate was higher for Group F, indicating that a larger share of applicants who experienced repayment difficulties were classified as lower risk.
+
+The XNA group contained only two applicants and was excluded from the main comparison.
+
+These differences do not establish discrimination or fairness. Further investigation would be required before considering real-world deployment.
